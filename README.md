@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0027-remove-element/) | Easy |
 | [0078-subsets](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0088-merge-sorted-array/) | Easy |
 | [0198-house-robber](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0198-house-robber/) | Medium |
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0027-remove-element/) | Easy |
 | [0061-rotate-list](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0061-rotate-list/) | Medium |
 | [0088-merge-sorted-array](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0088-merge-sorted-array/) | Easy |
 ## Depth-First Search
