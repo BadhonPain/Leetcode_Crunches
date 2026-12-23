@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0072-edit-distance](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0072-edit-distance/) | Medium |
+| [0242-valid-anagram](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0242-valid-anagram/) | Easy |
 | [0516-longest-palindromic-subsequence](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Binary Search
@@ -94,4 +95,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0088-merge-sorted-array/) | Easy |
+| [0242-valid-anagram](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0242-valid-anagram/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
