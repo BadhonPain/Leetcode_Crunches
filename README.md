@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0072-edit-distance/) | Medium |
 | [0198-house-robber](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0198-house-robber/) | Medium |
@@ -28,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0027-remove-element](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0027-remove-element/) | Easy |
+| [0053-maximum-subarray](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0053-maximum-subarray/) | Medium |
 | [0078-subsets](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0078-subsets/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0088-merge-sorted-array/) | Easy |
@@ -100,4 +102,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0242-valid-anagram/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/BadhonPain/Leetcode_Crunches/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
